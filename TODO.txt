@@ -1,0 +1,63 @@
++ Fix output information regarding the order of videos, and the total number of videos downloaded
++ Count webm and mp3 download as one (i.e. 1/9)
++ Name download playlist sub folder after the playlist title, instead of playlist ID
++ Name zip archive after the playlist title, and put it in the downloads folder next to playlist sub-folder
++ Create separate zip archives for mp3 and mp4 (even if the same playlist is downloaded twice). In archive filename add extension "_mp3" or "_mp4" depending on selected file format
++ Create sepparate zip archives for mp3 and mp4 files (even if the same playlist is downloaded twice).
++ In archive filename add prefix with timestamp and extension "_mp3" or "_mp4" depending on selected file format. So the final filename should be: [current timestamp] - [playlist name] - [mp3|mp4]. Apply this naming rule to playlist subfolder as well.
++ Clear button should reset all fields as well as YouTube URL and Output fields.
++ Create debug log with information from output pane, file should be named: log.txt
+  Each Download sesstion should update the log file,
+  Each Download sessionn log should should start with blank row, followed with a text: "[current timestamp] Log", and then followed with a blank row
++ Create compile_log.txt to store compilation information. Each compilation should update the compile_log.txt
+  Each compilation log should start with a empty line, followed by: "[current timestamp] - Compilation log" , followed by empty line
++ Fix button controls: Enable Cancel button during downloading session; 
++ Fix download button behavior: Enable Download button opon completed or canceled download session;
++ Clear both progress bars when download session finishes;
++ Fix status bar: Default message should be: "Ready.", During downloading session it should be: "Working...", and when download session finishes it should return to: "Ready."
++ Add icon for the application;
++ compile_log.txt is overwritten instead of updated. New logs shold be appended after the old ones;
++ Enrich compile.bat output with usefull information such as compilation parameters and the outcome of compilation;
++ Added pause statement in the compilation script: compile.bat;
++ Make UI responsive - window resizable / maximizible (stretch UI elements both horizontaly and verticaly, proportionaly to window size);
+
+- Rename label "YouTube" to "YouTube URL";
+
+X In the Download pane, display the name of the downloaded videos (completed downloads only);
+X Enable user to select exact file format and quality setting: 
+  Default selection is: 251 - WebM VP9 Opus ~160kbps (medium quality)
+  Other available formats are:
+  
+    251 - WebM VP9 Opus ~160kbps (medium quality)
+    140 - M4A AAC ~128kbps (audio only)
+    250 - WebM Opus ~70kbps (low quality audio)
+    249 - WebM Opus ~50kbps (low quality audio)
+    171 - WebM Vorbis ~128kbps (audio only)
+    160 - MP4 144p (video only)
+    133 - MP4 24p (video only)
+    134 - MP4 36p (video only)
+    135 - MP4 48p (video only)
+    136 - MP4 72p (video only)
+    137 - MP4 100p (video only)
+    138 - MP4 260p (high quality)
+    22  - MP4 720p (standard)
+    18  - MP4 360p(standard)
+    17  - MP4 144p(standard)
+  
+- Optimize the source code by applying some DRY and good practices, make source code more compact and clean;
+- Improve performance by fixing RAM memory handling;
+- Optimize build by removing some unneccessary libraries and parts of the unused code;
+
+- FFMPEG and YT-DLP are way too large, is there any way to use individual components that are necessary for downloading videos in mp3/mp4, and avoid using unneccessary large compiled versions;
+
+- Enable multiple playlist downloads at once (one playlist per thread)
+  (while downloading one playlist, enable user to start another playlist download)
+  Consider tabs for multi-threaded work;
+  
+- Update compile.bat:
+  Add options to compile for different operating systems (support Windows 11, Ubuntu Linux and MacOS)
+  Add options for fast compilation and CPU optimizations;
+
+- Update readme.md;
+
+- Share beta freeware to friends: Milan, Zarko, Nenad, Tina, Filip, Dragce i Jelena, Stefan, Vuk i Jelena, Aleksandar R, Matej, Borko, Dragica i Toma, Ivan i Marina, Maja, 

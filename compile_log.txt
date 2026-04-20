@@ -1,0 +1,277 @@
+ 
+[20260420_113913] - Compilation log 
+ 
+Date/Time: 20260420_113913 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+Compile parameters: 
+  gcc -o yt-get2.exe main2.c resources.rc -std=c99 -lcomctl32 -lgdi32 -luser32 -lshell32 -lole32 -lm -mwindows 
+ 
+--- Compilation Output --- 
+ 
+--- End Output --- 
+ 
+ 
+[20260420_114031] - Compilation log 
+ 
+Date/Time: 20260420_114031 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+Compile parameters: 
+  gcc -o yt-get2.exe main2.c resources.rc -std=c99 -lcomctl32 -lgdi32 -luser32 -lshell32 -lole32 -lm -mwindows 
+ 
+--- Compilation Output --- 
+ 
+--- End Output --- 
+ 
+ 
+[20260420_114618] - Compilation log 
+ 
+Date/Time: 20260420_114618 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+Compile parameters: 
+  gcc -o yt-get2.exe main2.c resources.res -std=c99 -lcomctl32 -lgdi32 -luser32 -lshell32 -lole32 -lm -mwindows 
+ 
+--- Compilation Output --- 
+Status: FAILED 
+Error code: 0 
+ 
+Compilation completed with ERRORS 
+ 
+[20260420_114958] - Compilation log 
+ 
+Date/Time: 20260420_114958 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+Compile parameters: 
+  gcc -o yt-get2.exe main2.c resources.res -std=c99 -lcomctl32 -lgdi32 -luser32 -lshell32 -lole32 -lm -mwindows 
+ 
+--- Compilation Output --- 
+Status: FAILED 
+Error code: 0 
+ 
+Compilation completed with ERRORS 
+ 
+[20260420_115150] - Compilation log 
+ 
+Date/Time: 20260420_115150 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+Compile parameters: 
+  gcc -o yt-get2.exe main2.c resources.res -std=c99 -lcomctl32 -lgdi32 -luser32 -lshell32 -lole32 -lm -mwindows 
+ 
+--- Compilation Output --- 
+Status: FAILED 
+Error code: 0 
+ 
+Compilation completed with ERRORS 
+0 
+ 
+[20260420_115340] - Compilation log 
+ 
+Date/Time: 20260420_115340 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+Compile parameters: 
+  gcc -o yt-get2.exe main2.c resources.res -std=c99 -lcomctl32 -lgdi32 -luser32 -lshell32 -lole32 -lm -mwindows 
+ 
+--- Compilation Output --- 
+Status: FAILED 
+Error code: 0 
+ 
+Compilation completed with ERRORS 
+ 
+[20260420_115458] - Compilation log 
+ 
+Date/Time: 20260420_115458 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+--- Compilation Output --- 
+Status: SUCCESS 
+Output file size: 303941 bytes 
+yt-get2.exe
+ 
+Compilation completed without errors 
+ 
+[20260420_115541] - Compilation log 
+ 
+Date/Time: 20260420_115541 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+--- Compilation Output --- 
+Status: SUCCESS 
+Output file size: 303941 bytes 
+yt-get2.exe
+ 
+Compilation completed without errors 
+ 
+[20260420_115819] - Compilation log 
+ 
+Date/Time: 20260420_115819 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+--- Compilation Output --- 
+Status: SUCCESS 
+Output file size: 303941 bytes 
+yt-get2.exe
+ 
+Compilation completed without errors 
+ 
+[20260420_120517] - Compilation log 
+ 
+Date/Time: 20260420_120517 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+--- Compilation Output --- 
+Status: SUCCESS 
+Output file size: 303941 bytes 
+yt-get2.exe
+ 
+Compilation completed without errors 
+ 
+[20260420_121252] - Compilation log 
+ 
+Date/Time: 20260420_121252 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+--- Compilation Output --- 
+Status: SUCCESS 
+Output file size: 303941 bytes 
+yt-get2.exe
+ 
+Compilation completed without errors 
+ 
+[20260420_121550] - Compilation log 
+ 
+Date/Time: 20260420_121550 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+--- Compilation Output --- 
+Status: SUCCESS 
+Output file size: 303941 bytes 
+yt-get2.exe
+ 
+Compilation completed without errors 
+ 
+[20260420_122140] - Compilation log 
+ 
+Date/Time: 20260420_122140 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+--- Compilation Output --- 
+Status: SUCCESS 
+Output file size: 303941 bytes 
+yt-get2.exe
+ 
+Compilation completed without errors 
+ 
+[20260420_122221] - Compilation log 
+ 
+Date/Time: 20260420_122221 
+User: petar.ilic 
+Computer: P-Ilic0625 
+ 
+Compiler: GCC (MinGW-w64) 
+ 
+Source file: main2.c 
+Resource file: resources.rc 
+Output file: yt-get2.exe 
+ 
+--- Compilation Output --- 
+Status: SUCCESS 
+Output file size: 303941 bytes 
+yt-get2.exe
+ 
+Compilation completed without errors 

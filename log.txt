@@ -1,0 +1,895 @@
+
+[20260420_095208] Log
+
+[09:52:14] === Starting Download Task ===
+[09:52:14] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae
+[09:52:14] Format: mp3
+[09:52:14] Output: C:\repos\yt-get2\Downloads\20260420_095202 - 90OST_mp3
+[09:52:14] Videos: 9 (playlist)
+[09:52:14] =================================
+[09:52:16] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae
+[09:52:16] [youtube:tab] PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae: Downloading webpage
+[09:52:16] [youtube] Extracting URL: https://www.youtube.com/watch?v=GG778ivcQAE
+[09:52:16] [youtube] GG778ivcQAE: Downloading webpage
+[09:52:18] [info] GG778ivcQAE: Downloading 1 format(s): 251
+[09:52:18] [info] GG778ivcQAE:: WebM VP9 Opus ~160kbps (medium quality)
+[09:52:18] 
+--- Downloading [1/9]: Connected.webm ---
+[09:52:18] [INFO] Connected.webm
+[09:52:18] [1/9] Completed: Connected.webm
+[DONE] Connected.webm
+[09:52:18] 
+--- Downloading [1/9]: Connected.mp3 ---
+[09:52:18] [INFO] Connected.mp3
+[09:52:24] [youtube] Extracting URL: https://www.youtube.com/watch?v=Bz4l9_bzfZM
+[09:52:24] [youtube] Bz4l9_bzfZM: Downloading webpage
+[09:52:26] [info] Bz4l9_bzfZM: Downloading 1 format(s): 251
+[09:52:26] [info] Bz4l9_bzfZM:: WebM VP9 Opus ~160kbps (medium quality)
+[09:52:26] 
+--- Downloading [2/9]: Song 2.webm ---
+[09:52:26] [INFO] Song 2.webm
+[09:52:26] [2/9] Completed: Song 2.webm
+[DONE] Song 2.webm
+[09:52:26] 
+--- Downloading [2/9]: Song 2.mp3 ---
+[09:52:26] [INFO] Song 2.mp3
+[09:52:28] [youtube] Extracting URL: https://www.youtube.com/watch?v=t6twhXA1Gyw
+[09:52:28] [youtube] t6twhXA1Gyw: Downloading webpage
+[09:52:29] [info] t6twhXA1Gyw: Downloading 1 format(s): 251
+[09:52:29] [info] t6twhXA1Gyw:: WebM VP9 Opus ~160kbps (medium quality)
+[09:52:29] 
+--- Downloading [3/9]: The Crystal Method - Busy Child.webm ---
+[09:52:29] [INFO] The Crystal Method - Busy Child.webm
+[09:52:29] [3/9] Completed: The Crystal Method - Busy Child.webm
+[DONE] The Crystal Method - Busy Child.webm
+[09:52:29] 
+--- Downloading [3/9]: The Crystal Method - Busy Child.mp3 ---
+[09:52:29] [INFO] The Crystal Method - Busy Child.mp3
+[09:52:34] [youtube] Extracting URL: https://www.youtube.com/watch?v=38Gz8EZvnU8
+[09:52:34] [youtube] 38Gz8EZvnU8: Downloading webpage
+[09:52:36] [info] 38Gz8EZvnU8: Downloading 1 format(s): 251
+[09:52:36] [info] 38Gz8EZvnU8:: WebM VP9 Opus ~160kbps (medium quality)
+[09:52:36] 
+--- Downloading [4/9]: Mig-29 Fulcrum menu theme.webm ---
+[09:52:36] [INFO] Mig-29 Fulcrum menu theme.webm
+[09:52:36] [4/9] Completed: Mig-29 Fulcrum menu theme.webm
+[DONE] Mig-29 Fulcrum menu theme.webm
+[09:52:36] 
+--- Downloading [4/9]: Mig-29 Fulcrum menu theme.mp3 ---
+[09:52:36] [INFO] Mig-29 Fulcrum menu theme.mp3
+[09:52:39] [youtube] Extracting URL: https://www.youtube.com/watch?v=fKKNPLowteY
+[09:52:39] [youtube] fKKNPLowteY: Downloading webpage
+[09:52:40] [info] fKKNPLowteY: Downloading 1 format(s): 251
+[09:52:40] [info] fKKNPLowteY:: WebM VP9 Opus ~160kbps (medium quality)
+[09:52:40] 
+--- Downloading [5/9]: Blue Boy - Remember Me (Original 12).webm ---
+[09:52:40] [INFO] Blue Boy - Remember Me (Original 12).webm
+[09:52:40] [5/9] Completed: Blue Boy - Remember Me (Original 12).webm
+[DONE] Blue Boy - Remember Me (Original 12).webm
+[09:52:40] 
+--- Downloading [5/9]: Blue Boy - Remember Me (Original 12).mp3 ---
+[09:52:40] [INFO] Blue Boy - Remember Me (Original 12).mp3
+[09:52:53] [youtube] Extracting URL: https://www.youtube.com/watch?v=RkFKbd0LraY
+[09:52:53] [youtube] RkFKbd0LraY: Downloading webpage
+[09:52:55] [info] RkFKbd0LraY: Downloading 1 format(s): 251
+[09:52:55] [info] RkFKbd0LraY:: WebM VP9 Opus ~160kbps (medium quality)
+[09:52:55] 
+--- Downloading [6/9]: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm ---
+[09:52:55] [INFO] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[09:52:55] [6/9] Completed: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[DONE] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[09:52:55] 
+--- Downloading [6/9]: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).mp3 ---
+[09:52:55] [INFO] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).mp3
+[09:53:02] [youtube] Extracting URL: https://www.youtube.com/watch?v=4zTYgsBKKF0
+[09:53:02] [youtube] 4zTYgsBKKF0: Downloading webpage
+[09:53:03] [info] 4zTYgsBKKF0: Downloading 1 format(s): 140
+[09:53:03] [info] 4zTYgsBKKF0:: M4A AAC ~128kbps (audio only)
+[09:53:03] 
+--- Downloading [7/9]: Cellblock  X - on & on.m4a ---
+[09:53:03] [INFO] Cellblock  X - on & on.m4a
+[09:53:03] [7/9] Completed: Cellblock  X - on & on.m4a
+[DONE] Cellblock  X - on & on.m4a
+[09:53:04] 
+--- Downloading [7/9]: Cellblock  X - on & on.mp3 ---
+[09:53:04] [INFO] Cellblock  X - on & on.mp3
+[09:53:07] [youtube] Extracting URL: https://www.youtube.com/watch?v=ALBKFB28E0M
+[09:53:07] [youtube] ALBKFB28E0M: Downloading webpage
+[09:53:08] [info] ALBKFB28E0M: Downloading 1 format(s): 251
+[09:53:08] [info] ALBKFB28E0M:: WebM VP9 Opus ~160kbps (medium quality)
+[09:53:09] 
+--- Downloading [8/9]: Descent Into Cerberon - Sonic Mayhem.webm ---
+[09:53:09] [INFO] Descent Into Cerberon - Sonic Mayhem.webm
+[09:53:09] [8/9] Completed: Descent Into Cerberon - Sonic Mayhem.webm
+[DONE] Descent Into Cerberon - Sonic Mayhem.webm
+[09:53:09] 
+--- Downloading [8/9]: Descent Into Cerberon - Sonic Mayhem.mp3 ---
+[09:53:09] [INFO] Descent Into Cerberon - Sonic Mayhem.mp3
+[09:53:12] [youtube] Extracting URL: https://www.youtube.com/watch?v=4bfyC0ficBc
+[09:53:12] [youtube] 4bfyC0ficBc: Downloading webpage
+[09:53:13] [info] 4bfyC0ficBc: Downloading 1 format(s): 251
+[09:53:13] [info] 4bfyC0ficBc:: WebM VP9 Opus ~160kbps (medium quality)
+[09:53:13] 
+--- Downloading [9/9]: Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm ---
+[09:53:13] [INFO] Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[09:53:13] [9/9] Completed: Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[DONE] Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[09:53:13] 
+--- Downloading [9/9]: Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3 ---
+[09:53:13] [INFO] Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3
+[09:53:21] [generic] Extracting URL: 2>&1
+[09:53:22] 
+========================================
+[09:53:22] Download Complete!
+[09:53:22] ----------------------------------------
+[09:53:22] File: Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3
+[09:53:22] Progress: 9/9 videos
+[09:53:22] Time: 1m 7s
+[09:53:22] Output: C:\repos\yt-get2\Downloads\20260420_095202 - 90OST_mp3
+[09:53:22] ========================================
+[09:53:22] [INFO] Creating archive...
+[09:53:25] [OK] C:\repos\yt-get2\Downloads\20260420_095202 - 90OST_mp3.zip
+
+[20260420_095420] Log
+
+[09:54:25] === Starting Download Task ===
+[09:54:25] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae
+[09:54:25] Format: mp3
+[09:54:25] Output: C:\repos\yt-get2\Downloads\20260420_095413 - 90OST_mp3
+[09:54:25] Videos: 9 (playlist)
+[09:54:25] =================================
+[09:54:27] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae
+[09:54:27] [youtube:tab] PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae: Downloading webpage
+[09:54:28] [youtube] Extracting URL: https://www.youtube.com/watch?v=GG778ivcQAE
+[09:54:28] [youtube] GG778ivcQAE: Downloading webpage
+[09:54:29] [info] GG778ivcQAE: Downloading 1 format(s): 251
+[09:54:29] [info] GG778ivcQAE:: WebM VP9 Opus ~160kbps (medium quality)
+[09:54:29] 
+--- Downloading [1/9]: Connected.webm ---
+[09:54:29] [INFO] Connected.webm
+[09:54:29] [1/9] Completed: Connected.webm
+[DONE] Connected.webm
+[09:54:30] 
+--- Downloading [1/9]: Connected.mp3 ---
+[09:54:30] [INFO] Connected.mp3
+[09:54:35] [youtube] Extracting URL: https://www.youtube.com/watch?v=Bz4l9_bzfZM
+[09:54:35] [youtube] Bz4l9_bzfZM: Downloading webpage
+[09:54:36] [info] Bz4l9_bzfZM: Downloading 1 format(s): 251
+[09:54:36] [info] Bz4l9_bzfZM:: WebM VP9 Opus ~160kbps (medium quality)
+[09:54:37] 
+--- Downloading [2/9]: Song 2.webm ---
+[09:54:37] [INFO] Song 2.webm
+[09:54:37] [2/9] Completed: Song 2.webm
+[DONE] Song 2.webm
+[09:54:37] 
+--- Downloading [2/9]: Song 2.mp3 ---
+[09:54:37] [INFO] Song 2.mp3
+[09:54:39] [youtube] Extracting URL: https://www.youtube.com/watch?v=t6twhXA1Gyw
+[09:54:39] [youtube] t6twhXA1Gyw: Downloading webpage
+[09:54:40] [info] t6twhXA1Gyw: Downloading 1 format(s): 251
+[09:54:40] [info] t6twhXA1Gyw:: WebM VP9 Opus ~160kbps (medium quality)
+[09:54:40] 
+--- Downloading [3/9]: The Crystal Method - Busy Child.webm ---
+[09:54:40] [INFO] The Crystal Method - Busy Child.webm
+[09:54:40] [3/9] Completed: The Crystal Method - Busy Child.webm
+[DONE] The Crystal Method - Busy Child.webm
+[09:54:40] 
+--- Downloading [3/9]: The Crystal Method - Busy Child.mp3 ---
+[09:54:40] [INFO] The Crystal Method - Busy Child.mp3
+[DONE] Mig-29 Fulcrum menu theme.webm
+
+[20260420_100820] Log
+
+[10:08:27] === Starting Download Task ===
+[10:08:27] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae
+[10:08:27] Format: mp3
+[10:08:27] Output: C:\repos\yt-get2\Downloads\20260420_100815 - 90OST_mp3
+[10:08:27] Videos: 9 (playlist)
+[10:08:27] =================================
+[10:08:29] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae
+[10:08:29] [youtube:tab] PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae: Downloading webpage
+[10:08:30] [youtube] Extracting URL: https://www.youtube.com/watch?v=GG778ivcQAE
+[10:08:30] [youtube] GG778ivcQAE: Downloading webpage
+[10:08:31] [info] GG778ivcQAE: Downloading 1 format(s): 251
+[10:08:31] [info] GG778ivcQAE:: WebM VP9 Opus ~160kbps (medium quality)
+[10:08:31] 
+--- Downloading [1/9]: Connected.webm ---
+[10:08:31] [INFO] Connected.webm
+[10:08:31] [1/9] Completed: Connected.webm
+[DONE] Connected.webm
+[10:08:31] 
+--- Downloading [1/9]: Connected.mp3 ---
+[10:08:31] [INFO] Connected.mp3
+[10:08:39] [youtube] Extracting URL: https://www.youtube.com/watch?v=Bz4l9_bzfZM
+[10:08:39] [youtube] Bz4l9_bzfZM: Downloading webpage
+[10:08:40] [info] Bz4l9_bzfZM: Downloading 1 format(s): 251
+[10:08:40] [info] Bz4l9_bzfZM:: WebM VP9 Opus ~160kbps (medium quality)
+[10:08:41] 
+--- Downloading [2/9]: Song 2.webm ---
+[10:08:41] [INFO] Song 2.webm
+[10:08:41] [2/9] Completed: Song 2.webm
+[DONE] Song 2.webm
+[10:08:41] 
+--- Downloading [2/9]: Song 2.mp3 ---
+[10:08:41] [INFO] Song 2.mp3
+[10:08:43] [youtube] Extracting URL: https://www.youtube.com/watch?v=t6twhXA1Gyw
+[10:08:43] [youtube] t6twhXA1Gyw: Downloading webpage
+[10:08:44] [info] t6twhXA1Gyw: Downloading 1 format(s): 251
+[10:08:44] [info] t6twhXA1Gyw:: WebM VP9 Opus ~160kbps (medium quality)
+[10:08:45] 
+--- Downloading [3/9]: The Crystal Method - Busy Child.webm ---
+[10:08:45] [INFO] The Crystal Method - Busy Child.webm
+[10:08:45] [3/9] Completed: The Crystal Method - Busy Child.webm
+[DONE] The Crystal Method - Busy Child.webm
+[10:08:45] 
+--- Downloading [3/9]: The Crystal Method - Busy Child.mp3 ---
+[10:08:45] [INFO] The Crystal Method - Busy Child.mp3
+[10:08:49] [youtube] Extracting URL: https://www.youtube.com/watch?v=38Gz8EZvnU8
+[10:08:49] [youtube] 38Gz8EZvnU8: Downloading webpage
+[10:08:50] [info] 38Gz8EZvnU8: Downloading 1 format(s): 251
+[10:08:50] [info] 38Gz8EZvnU8:: WebM VP9 Opus ~160kbps (medium quality)
+[10:08:51] 
+--- Downloading [4/9]: Mig-29 Fulcrum menu theme.webm ---
+[10:08:51] [INFO] Mig-29 Fulcrum menu theme.webm
+[10:08:51] [4/9] Completed: Mig-29 Fulcrum menu theme.webm
+[DONE] Mig-29 Fulcrum menu theme.webm
+[10:08:51] 
+--- Downloading [4/9]: Mig-29 Fulcrum menu theme.mp3 ---
+[10:08:51] [INFO] Mig-29 Fulcrum menu theme.mp3
+[10:08:55] [youtube] Extracting URL: https://www.youtube.com/watch?v=fKKNPLowteY
+[10:08:55] [youtube] fKKNPLowteY: Downloading webpage
+[10:08:57] [info] fKKNPLowteY: Downloading 1 format(s): 251
+[10:08:57] [info] fKKNPLowteY:: WebM VP9 Opus ~160kbps (medium quality)
+[10:08:57] 
+--- Downloading [5/9]: Blue Boy - Remember Me (Original 12).webm ---
+[10:08:57] [INFO] Blue Boy - Remember Me (Original 12).webm
+[10:08:57] [5/9] Completed: Blue Boy - Remember Me (Original 12).webm
+[DONE] Blue Boy - Remember Me (Original 12).webm
+[10:08:57] 
+--- Downloading [5/9]: Blue Boy - Remember Me (Original 12).mp3 ---
+[10:08:57] [INFO] Blue Boy - Remember Me (Original 12).mp3
+[10:09:09] [youtube] Extracting URL: https://www.youtube.com/watch?v=RkFKbd0LraY
+[10:09:09] [youtube] RkFKbd0LraY: Downloading webpage
+[10:09:11] [info] RkFKbd0LraY: Downloading 1 format(s): 251
+[10:09:11] [info] RkFKbd0LraY:: WebM VP9 Opus ~160kbps (medium quality)
+[10:09:11] 
+--- Downloading [6/9]: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm ---
+[10:09:11] [INFO] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[10:09:11] [6/9] Completed: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[DONE] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[10:09:11] 
+--- Downloading [6/9]: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).mp3 ---
+[10:09:11] [INFO] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).mp3
+[10:09:17] [youtube] Extracting URL: https://www.youtube.com/watch?v=4zTYgsBKKF0
+[10:09:17] [youtube] 4zTYgsBKKF0: Downloading webpage
+[10:09:18] [info] 4zTYgsBKKF0: Downloading 1 format(s): 140
+[10:09:18] [info] 4zTYgsBKKF0:: M4A AAC ~128kbps (audio only)
+[10:09:18] 
+--- Downloading [7/9]: Cellblock  X - on & on.m4a ---
+[10:09:18] [INFO] Cellblock  X - on & on.m4a
+[10:09:18] [7/9] Completed: Cellblock  X - on & on.m4a
+[DONE] Cellblock  X - on & on.m4a
+[10:09:19] 
+--- Downloading [7/9]: Cellblock  X - on & on.mp3 ---
+[10:09:19] [INFO] Cellblock  X - on & on.mp3
+[10:09:22] [youtube] Extracting URL: https://www.youtube.com/watch?v=ALBKFB28E0M
+[10:09:22] [youtube] ALBKFB28E0M: Downloading webpage
+[10:09:23] [info] ALBKFB28E0M: Downloading 1 format(s): 251
+[10:09:23] [info] ALBKFB28E0M:: WebM VP9 Opus ~160kbps (medium quality)
+[10:09:23] 
+--- Downloading [8/9]: Descent Into Cerberon - Sonic Mayhem.webm ---
+[10:09:23] [INFO] Descent Into Cerberon - Sonic Mayhem.webm
+[10:09:23] [8/9] Completed: Descent Into Cerberon - Sonic Mayhem.webm
+[DONE] Descent Into Cerberon - Sonic Mayhem.webm
+[10:09:23] 
+--- Downloading [8/9]: Descent Into Cerberon - Sonic Mayhem.mp3 ---
+[10:09:23] [INFO] Descent Into Cerberon - Sonic Mayhem.mp3
+[10:09:26] [youtube] Extracting URL: https://www.youtube.com/watch?v=4bfyC0ficBc
+[10:09:26] [youtube] 4bfyC0ficBc: Downloading webpage
+[10:09:27] [info] 4bfyC0ficBc: Downloading 1 format(s): 251
+[10:09:27] [info] 4bfyC0ficBc:: WebM VP9 Opus ~160kbps (medium quality)
+[10:09:27] 
+--- Downloading [9/9]: Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm ---
+[10:09:27] [INFO] Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[10:09:27] [9/9] Completed: Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[DONE] Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[10:09:28] 
+--- Downloading [9/9]: Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3 ---
+[10:09:28] [INFO] Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3
+[10:09:35] [generic] Extracting URL: 2>&1
+[10:09:35] 
+========================================
+[10:09:35] Download Complete!
+[10:09:35] ----------------------------------------
+[10:09:35] File: Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3
+[10:09:35] Progress: 9/9 videos
+[10:09:35] Time: 1m 8s
+[10:09:35] Output: C:\repos\yt-get2\Downloads\20260420_100815 - 90OST_mp3
+[10:09:35] ========================================
+[10:09:35] [INFO] Creating archive...
+[10:09:39] [OK] C:\repos\yt-get2\Downloads\20260420_100815 - 90OST_mp3.zip
+
+[20260420_101042] Log
+
+[10:10:48] === Starting Download Task ===
+[10:10:48] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae
+[10:10:48] Format: mp3
+[10:10:48] Output: C:\repos\yt-get2\Downloads\20260420_101036 - 90OST_mp3
+[10:10:48] Videos: 9 (playlist)
+[10:10:48] =================================
+[10:10:49] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae
+[10:10:49] [youtube:tab] PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae: Downloading webpage
+[10:10:51] [youtube] Extracting URL: https://www.youtube.com/watch?v=GG778ivcQAE
+[10:10:51] [youtube] GG778ivcQAE: Downloading webpage
+[10:10:52] [info] GG778ivcQAE: Downloading 1 format(s): 251
+[10:10:52] [info] GG778ivcQAE:: WebM VP9 Opus ~160kbps (medium quality)
+[10:10:52] 
+--- Downloading [1/9]: Connected.webm ---
+[10:10:52] [INFO] Connected.webm
+[10:10:52] [1/9] Completed: Connected.webm
+[DONE] Connected.webm
+[10:10:52] 
+--- Downloading [1/9]: Connected.mp3 ---
+[10:10:52] [INFO] Connected.mp3
+[10:10:59] [youtube] Extracting URL: https://www.youtube.com/watch?v=Bz4l9_bzfZM
+[10:10:59] [youtube] Bz4l9_bzfZM: Downloading webpage
+[10:11:00] [info] Bz4l9_bzfZM: Downloading 1 format(s): 251
+[10:11:00] [info] Bz4l9_bzfZM:: WebM VP9 Opus ~160kbps (medium quality)
+[10:11:00] 
+--- Downloading [2/9]: Song 2.webm ---
+[10:11:00] [INFO] Song 2.webm
+[10:11:00] [2/9] Completed: Song 2.webm
+[DONE] Song 2.webm
+[10:11:00] 
+--- Downloading [2/9]: Song 2.mp3 ---
+[10:11:00] [INFO] Song 2.mp3
+[10:11:03] [youtube] Extracting URL: https://www.youtube.com/watch?v=t6twhXA1Gyw
+[10:11:03] [youtube] t6twhXA1Gyw: Downloading webpage
+[10:11:03] [info] t6twhXA1Gyw: Downloading 1 format(s): 251
+[10:11:03] [info] t6twhXA1Gyw:: WebM VP9 Opus ~160kbps (medium quality)
+[10:11:04] 
+--- Downloading [3/9]: The Crystal Method - Busy Child.webm ---
+[10:11:04] [INFO] The Crystal Method - Busy Child.webm
+[10:11:04] [3/9] Completed: The Crystal Method - Busy Child.webm
+[DONE] The Crystal Method - Busy Child.webm
+[10:11:04] 
+--- Downloading [3/9]: The Crystal Method - Busy Child.mp3 ---
+[10:11:04] [INFO] The Crystal Method - Busy Child.mp3
+[10:11:09] [youtube] Extracting URL: https://www.youtube.com/watch?v=38Gz8EZvnU8
+[10:11:09] [youtube] 38Gz8EZvnU8: Downloading webpage
+[10:11:10] [info] 38Gz8EZvnU8: Downloading 1 format(s): 251
+[10:11:10] [info] 38Gz8EZvnU8:: WebM VP9 Opus ~160kbps (medium quality)
+[10:11:10] 
+--- Downloading [4/9]: Mig-29 Fulcrum menu theme.webm ---
+[10:11:10] [INFO] Mig-29 Fulcrum menu theme.webm
+[10:11:10] [4/9] Completed: Mig-29 Fulcrum menu theme.webm
+[DONE] Mig-29 Fulcrum menu theme.webm
+[10:11:11] 
+--- Downloading [4/9]: Mig-29 Fulcrum menu theme.mp3 ---
+[10:11:11] [INFO] Mig-29 Fulcrum menu theme.mp3
+[10:11:14] [youtube] Extracting URL: https://www.youtube.com/watch?v=fKKNPLowteY
+[10:11:14] [youtube] fKKNPLowteY: Downloading webpage
+[10:11:15] [info] fKKNPLowteY: Downloading 1 format(s): 251
+[10:11:15] [info] fKKNPLowteY:: WebM VP9 Opus ~160kbps (medium quality)
+[10:11:16] 
+--- Downloading [5/9]: Blue Boy - Remember Me (Original 12).webm ---
+[10:11:16] [INFO] Blue Boy - Remember Me (Original 12).webm
+[10:11:16] [5/9] Completed: Blue Boy - Remember Me (Original 12).webm
+[DONE] Blue Boy - Remember Me (Original 12).webm
+[10:11:16] 
+--- Downloading [5/9]: Blue Boy - Remember Me (Original 12).mp3 ---
+[10:11:16] [INFO] Blue Boy - Remember Me (Original 12).mp3
+[10:11:24] [youtube] Extracting URL: https://www.youtube.com/watch?v=RkFKbd0LraY
+[10:11:24] [youtube] RkFKbd0LraY: Downloading webpage
+[10:11:25] [info] RkFKbd0LraY: Downloading 1 format(s): 251
+[10:11:25] [info] RkFKbd0LraY:: WebM VP9 Opus ~160kbps (medium quality)
+[10:11:25] 
+--- Downloading [6/9]: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm ---
+[10:11:25] [INFO] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[10:11:25] [6/9] Completed: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[DONE] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[10:11:25] 
+--- Downloading [6/9]: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).mp3 ---
+[10:11:25] [INFO] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).mp3
+[10:11:30] [youtube] Extracting URL: https://www.youtube.com/watch?v=4zTYgsBKKF0
+[10:11:30] [youtube] 4zTYgsBKKF0: Downloading webpage
+[10:11:31] [info] 4zTYgsBKKF0: Downloading 1 format(s): 140
+[10:11:31] [info] 4zTYgsBKKF0:: M4A AAC ~128kbps (audio only)
+[10:11:31] 
+--- Downloading [7/9]: Cellblock  X - on & on.m4a ---
+[10:11:31] [INFO] Cellblock  X - on & on.m4a
+[10:11:31] [7/9] Completed: Cellblock  X - on & on.m4a
+[DONE] Cellblock  X - on & on.m4a
+[10:11:31] 
+--- Downloading [7/9]: Cellblock  X - on & on.mp3 ---
+[10:11:31] [INFO] Cellblock  X - on & on.mp3
+[10:11:34] [youtube] Extracting URL: https://www.youtube.com/watch?v=ALBKFB28E0M
+[10:11:34] [youtube] ALBKFB28E0M: Downloading webpage
+[10:11:36] [info] ALBKFB28E0M: Downloading 1 format(s): 251
+[10:11:36] [info] ALBKFB28E0M:: WebM VP9 Opus ~160kbps (medium quality)
+[10:11:36] 
+--- Downloading [8/9]: Descent Into Cerberon - Sonic Mayhem.webm ---
+[10:11:36] [INFO] Descent Into Cerberon - Sonic Mayhem.webm
+[10:11:36] [8/9] Completed: Descent Into Cerberon - Sonic Mayhem.webm
+[DONE] Descent Into Cerberon - Sonic Mayhem.webm
+[10:11:36] 
+--- Downloading [8/9]: Descent Into Cerberon - Sonic Mayhem.mp3 ---
+[10:11:36] [INFO] Descent Into Cerberon - Sonic Mayhem.mp3
+[10:11:39] [youtube] Extracting URL: https://www.youtube.com/watch?v=4bfyC0ficBc
+[10:11:39] [youtube] 4bfyC0ficBc: Downloading webpage
+[10:11:39] [info] 4bfyC0ficBc: Downloading 1 format(s): 251
+[10:11:39] [info] 4bfyC0ficBc:: WebM VP9 Opus ~160kbps (medium quality)
+[10:11:40] 
+--- Downloading [9/9]: Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm ---
+[10:11:40] [INFO] Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[10:11:40] [9/9] Completed: Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[DONE] Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[10:11:40] 
+--- Downloading [9/9]: Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3 ---
+[10:11:40] [INFO] Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3
+[10:11:45] [generic] Extracting URL: 2>&1
+[10:11:45] 
+========================================
+[10:11:45] Download Complete!
+[10:11:45] ----------------------------------------
+[10:11:45] File: Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3
+[10:11:45] Progress: 9/9 videos
+[10:11:45] Time: 0m 57s
+[10:11:45] Output: C:\repos\yt-get2\Downloads\20260420_101036 - 90OST_mp3
+[10:11:45] ========================================
+[10:11:45] [INFO] Creating archive...
+[10:11:49] [OK] C:\repos\yt-get2\Downloads\20260420_101036 - 90OST_mp3.zip
+
+[20260420_101723] Log
+
+[10:17:29] === Starting Download Task ===
+[10:17:29] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae
+[10:17:29] Format: mp3
+[10:17:29] Output: C:\repos\yt-get2\Downloads\20260420_101717 - 90OST_mp3
+[10:17:29] Videos: 9 (playlist)
+[10:17:29] =================================
+[10:17:31] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae
+[10:17:31] [youtube:tab] PLx6c-_ooIkXPR9EVe-UFuRnolyQ_9luae: Downloading webpage
+[10:17:32] [youtube] Extracting URL: https://www.youtube.com/watch?v=GG778ivcQAE
+[10:17:32] [youtube] GG778ivcQAE: Downloading webpage
+[10:17:33] [info] GG778ivcQAE: Downloading 1 format(s): 251
+[10:17:33] [info] GG778ivcQAE:: WebM VP9 Opus ~160kbps (medium quality)
+[10:17:33] 
+--- Downloading [1/9]: Connected.webm ---
+[10:17:33] [INFO] Connected.webm
+[10:17:34] [1/9] Completed: Connected.webm
+[DONE] Connected.webm
+[10:17:34] 
+--- Downloading [1/9]: Connected.mp3 ---
+[10:17:34] [INFO] Connected.mp3
+[10:17:40] [youtube] Extracting URL: https://www.youtube.com/watch?v=Bz4l9_bzfZM
+[10:17:40] [youtube] Bz4l9_bzfZM: Downloading webpage
+[10:17:41] [info] Bz4l9_bzfZM: Downloading 1 format(s): 251
+[10:17:41] [info] Bz4l9_bzfZM:: WebM VP9 Opus ~160kbps (medium quality)
+[10:17:41] 
+--- Downloading [2/9]: Song 2.webm ---
+[10:17:41] [INFO] Song 2.webm
+[10:17:42] [2/9] Completed: Song 2.webm
+[DONE] Song 2.webm
+[10:17:42] 
+--- Downloading [2/9]: Song 2.mp3 ---
+[10:17:42] [INFO] Song 2.mp3
+[10:17:44] [youtube] Extracting URL: https://www.youtube.com/watch?v=t6twhXA1Gyw
+[10:17:44] [youtube] t6twhXA1Gyw: Downloading webpage
+[10:17:45] [info] t6twhXA1Gyw: Downloading 1 format(s): 251
+[10:17:45] [info] t6twhXA1Gyw:: WebM VP9 Opus ~160kbps (medium quality)
+[10:17:46] 
+--- Downloading [3/9]: The Crystal Method - Busy Child.webm ---
+[10:17:46] [INFO] The Crystal Method - Busy Child.webm
+[10:17:46] [3/9] Completed: The Crystal Method - Busy Child.webm
+[DONE] The Crystal Method - Busy Child.webm
+[10:17:46] 
+--- Downloading [3/9]: The Crystal Method - Busy Child.mp3 ---
+[10:17:46] [INFO] The Crystal Method - Busy Child.mp3
+[10:17:51] [youtube] Extracting URL: https://www.youtube.com/watch?v=38Gz8EZvnU8
+[10:17:51] [youtube] 38Gz8EZvnU8: Downloading webpage
+[10:17:52] [info] 38Gz8EZvnU8: Downloading 1 format(s): 251
+[10:17:52] [info] 38Gz8EZvnU8:: WebM VP9 Opus ~160kbps (medium quality)
+[10:17:52] 
+--- Downloading [4/9]: Mig-29 Fulcrum menu theme.webm ---
+[10:17:52] [INFO] Mig-29 Fulcrum menu theme.webm
+[10:17:52] [4/9] Completed: Mig-29 Fulcrum menu theme.webm
+[DONE] Mig-29 Fulcrum menu theme.webm
+[10:17:52] 
+--- Downloading [4/9]: Mig-29 Fulcrum menu theme.mp3 ---
+[10:17:52] [INFO] Mig-29 Fulcrum menu theme.mp3
+[10:17:55] [youtube] Extracting URL: https://www.youtube.com/watch?v=fKKNPLowteY
+[10:17:55] [youtube] fKKNPLowteY: Downloading webpage
+[10:17:57] [info] fKKNPLowteY: Downloading 1 format(s): 251
+[10:17:57] [info] fKKNPLowteY:: WebM VP9 Opus ~160kbps (medium quality)
+[10:17:57] 
+--- Downloading [5/9]: Blue Boy - Remember Me (Original 12).webm ---
+[10:17:57] [INFO] Blue Boy - Remember Me (Original 12).webm
+[10:17:57] [5/9] Completed: Blue Boy - Remember Me (Original 12).webm
+[DONE] Blue Boy - Remember Me (Original 12).webm
+[10:17:58] 
+--- Downloading [5/9]: Blue Boy - Remember Me (Original 12).mp3 ---
+[10:17:58] [INFO] Blue Boy - Remember Me (Original 12).mp3
+[10:18:09] [youtube] Extracting URL: https://www.youtube.com/watch?v=RkFKbd0LraY
+[10:18:09] [youtube] RkFKbd0LraY: Downloading webpage
+[10:18:10] [info] RkFKbd0LraY: Downloading 1 format(s): 251
+[10:18:10] [info] RkFKbd0LraY:: WebM VP9 Opus ~160kbps (medium quality)
+[10:18:11] 
+--- Downloading [6/9]: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm ---
+[10:18:11] [INFO] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[10:18:11] [6/9] Completed: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[DONE] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).webm
+[10:18:11] 
+--- Downloading [6/9]: Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).mp3 ---
+[10:18:11] [INFO] Apollo 440 - Ain't Talkin' 'Bout Dub (HQ).mp3
+[10:18:17] [youtube] Extracting URL: https://www.youtube.com/watch?v=4zTYgsBKKF0
+[10:18:17] [youtube] 4zTYgsBKKF0: Downloading webpage
+[10:18:18] [info] 4zTYgsBKKF0: Downloading 1 format(s): 140
+[10:18:18] [info] 4zTYgsBKKF0:: M4A AAC ~128kbps (audio only)
+[10:18:18] 
+--- Downloading [7/9]: Cellblock  X - on & on.m4a ---
+[10:18:18] [INFO] Cellblock  X - on & on.m4a
+[10:18:18] [7/9] Completed: Cellblock  X - on & on.m4a
+[DONE] Cellblock  X - on & on.m4a
+[10:18:19] 
+--- Downloading [7/9]: Cellblock  X - on & on.mp3 ---
+[10:18:19] [INFO] Cellblock  X - on & on.mp3
+[10:18:22] [youtube] Extracting URL: https://www.youtube.com/watch?v=ALBKFB28E0M
+[10:18:22] [youtube] ALBKFB28E0M: Downloading webpage
+[10:18:23] [info] ALBKFB28E0M: Downloading 1 format(s): 251
+[10:18:23] [info] ALBKFB28E0M:: WebM VP9 Opus ~160kbps (medium quality)
+[10:18:23] 
+--- Downloading [8/9]: Descent Into Cerberon - Sonic Mayhem.webm ---
+[10:18:23] [INFO] Descent Into Cerberon - Sonic Mayhem.webm
+[10:18:24] [8/9] Completed: Descent Into Cerberon - Sonic Mayhem.webm
+[DONE] Descent Into Cerberon - Sonic Mayhem.webm
+[10:18:24] 
+--- Downloading [8/9]: Descent Into Cerberon - Sonic Mayhem.mp3 ---
+[10:18:24] [INFO] Descent Into Cerberon - Sonic Mayhem.mp3
+[10:18:27] [youtube] Extracting URL: https://www.youtube.com/watch?v=4bfyC0ficBc
+[10:18:27] [youtube] 4bfyC0ficBc: Downloading webpage
+[10:18:28] [info] 4bfyC0ficBc: Downloading 1 format(s): 251
+[10:18:28] [info] 4bfyC0ficBc:: WebM VP9 Opus ~160kbps (medium quality)
+[10:18:28] 
+--- Downloading [9/9]: Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm ---
+[10:18:28] [INFO] Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[10:18:28] [9/9] Completed: Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[DONE] Duke Nukem Forever 1998 full theme by James Grote (highest quality).webm
+[10:18:28] 
+--- Downloading [9/9]: Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3 ---
+[10:18:28] [INFO] Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3
+[10:18:35] [generic] Extracting URL: 2>&1
+[10:18:35] 
+========================================
+[10:18:35] Download Complete!
+[10:18:35] ----------------------------------------
+[10:18:35] File: Duke Nukem Forever 1998 full theme by James Grote (highest quality).mp3
+[10:18:35] Progress: 9/9 videos
+[10:18:35] Time: 1m 5s
+[10:18:35] Output: C:\repos\yt-get2\Downloads\20260420_101717 - 90OST_mp3
+[10:18:35] ========================================
+[10:18:35] [INFO] Creating archive...
+[10:18:39] [OK] C:\repos\yt-get2\Downloads\20260420_101717 - 90OST_mp3.zip
+
+[20260420_103314] Log
+
+[10:33:19] === Starting Download Task ===
+[10:33:19] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:33:19] Format: mp3
+[10:33:19] Output: C:\repos\yt-get2\Downloads\20260420_103310 - MichaelCassette_mp3
+[10:33:19] Videos: 1 (single)
+[10:33:19] =================================
+[10:33:20] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:33:20] [youtube:tab] PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF: Downloading webpage
+[10:33:21] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[10:33:21] [youtube] p_RaGkVge04: Downloading webpage
+[10:33:22] [info] p_RaGkVge04: Downloading 1 format(s): 251
+[10:33:22] [info] p_RaGkVge04:: WebM VP9 Opus ~160kbps (medium quality)
+[10:33:22] 
+--- Downloading [1/1]: Ghost In The Machine (Original Mix).webm ---
+[10:33:22] [INFO] Ghost In The Machine (Original Mix).webm
+[10:33:22] [1/1] Completed: Ghost In The Machine (Original Mix).webm
+[DONE] Ghost In The Machine (Original Mix).webm
+[10:33:23] 
+--- Downloading [1/1]: Ghost In The Machine (Original Mix).mp3 ---
+[10:33:23] [INFO] Ghost In The Machine (Original Mix).mp3
+[10:33:32] [generic] Extracting URL: 2>&1
+[10:33:32] 
+========================================
+[10:33:32] Download Complete!
+[10:33:32] ----------------------------------------
+[10:33:32] File: Ghost In The Machine (Original Mix).mp3
+[10:33:32] Time: 0m 13s
+[10:33:32] Output: C:\repos\yt-get2\Downloads\20260420_103310 - MichaelCassette_mp3
+[10:33:32] ========================================
+[10:33:32] [INFO] Creating archive...
+[10:33:34] [OK] C:\repos\yt-get2\Downloads\20260420_103310 - MichaelCassette_mp3.zip
+
+[20260420_103355] Log
+
+[10:34:01] === Starting Download Task ===
+[10:34:01] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+
+[20260420_103401] Log
+
+[10:34:01] Format: mp3
+[10:34:01] Output: C:\repos\yt-get2\Downloads\20260420_103357 - MichaelCassette_mp3
+[10:34:01] Videos: 1 (single)
+[10:34:01] =================================
+[10:34:05] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:34:05] [youtube:tab] PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF: Downloading webpage
+[10:34:05] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[10:34:05] [youtube] p_RaGkVge04: Downloading webpage
+[10:34:06] [info] p_RaGkVge04: Downloading 1 format(s): 251
+[10:34:06] [info] p_RaGkVge04:: WebM VP9 Opus ~160kbps (medium quality)
+[10:34:06] 
+--- Downloading [0/1]: Ghost In The Machine (Original Mix).webm ---
+[10:34:06] [INFO] Ghost In The Machine (Original Mix).webm
+[10:34:07] [0/1] Completed: Ghost In The Machine (Original Mix).webm
+[DONE] Ghost In The Machine (Original Mix).webm
+[10:34:07] 
+--- Downloading [0/1]: Ghost In The Machine (Original Mix).mp3 ---
+[10:34:07] [INFO] Ghost In The Machine (Original Mix).mp3
+[10:34:07] === Starting Download Task ===
+[10:34:07] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:34:07] Format: mp3
+
+[20260420_103407] Log
+
+[10:34:07] Output: C:\repos\yt-get2\Downloads\20260420_103401 - MichaelCassette_mp3
+[10:34:07] Videos: 1 (single)
+[10:34:07] =================================
+[10:34:10] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:34:10] [youtube:tab] PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF: Downloading webpage
+[10:34:11] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[10:34:11] [youtube] p_RaGkVge04: Downloading webpage
+[10:34:12] [info] p_RaGkVge04: Downloading 1 format(s): 251
+[10:34:12] [info] p_RaGkVge04:: WebM VP9 Opus ~160kbps (medium quality)
+[10:34:12] 
+--- Downloading [0/1]: Ghost In The Machine (Original Mix).webm ---
+[10:34:12] [INFO] Ghost In The Machine (Original Mix).webm
+[10:34:12] [0/1] Completed: Ghost In The Machine (Original Mix).webm
+[DONE] Ghost In The Machine (Original Mix).webm
+[10:34:12] 
+--- Downloading [0/1]: Ghost In The Machine (Original Mix).mp3 ---
+[10:34:12] [INFO] Ghost In The Machine (Original Mix).mp3
+
+[20260420_103412] Log
+
+[10:34:12] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:34:12] Format: mp3
+[10:34:12] Output: C:\repos\yt-get2\Downloads\20260420_103407 - MichaelCassette_mp3
+[10:34:12] Videos: 1 (single)
+[10:34:12] =================================
+[10:34:16] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:34:16] [youtube:tab] PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF: Downloading webpage
+[10:34:16] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[10:34:16] [youtube] p_RaGkVge04: Downloading webpage
+[10:34:17] [info] p_RaGkVge04: Downloading 1 format(s): 251
+[10:34:17] [info] p_RaGkVge04:: WebM VP9 Opus ~160kbps (medium quality)
+[10:34:18] 
+--- Downloading [0/1]: Ghost In The Machine (Original Mix).webm ---
+[10:34:18] [INFO] Ghost In The Machine (Original Mix).webm
+[10:34:18] [0/1] Completed: Ghost In The Machine (Original Mix).webm
+[DONE] Ghost In The Machine (Original Mix).webm
+
+[20260420_103418] Log
+
+[10:34:18] === Starting Download Task ===
+[10:34:18] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:34:18] Format: mp3
+[10:34:18] Output: C:\repos\yt-get2\Downloads\20260420_103412 - MichaelCassette_mp3
+[10:34:18] Videos: 1 (single)
+[10:34:18] =================================
+[10:34:18] 
+--- Downloading [0/1]: Ghost In The Machine (Original Mix).mp3 ---
+[10:34:18] [INFO] Ghost In The Machine (Original Mix).mp3
+[10:34:22] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:34:22] [youtube:tab] PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF: Downloading webpage
+[10:34:23] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[10:34:23] [youtube] p_RaGkVge04: Downloading webpage
+[10:34:23] [info] p_RaGkVge04: Downloading 1 format(s): 251
+[10:34:23] [info] p_RaGkVge04:: WebM VP9 Opus ~160kbps (medium quality)
+[10:34:24] 
+--- Downloading [0/1]: Ghost In The Machine (Original Mix).webm ---
+[10:34:24] [INFO] Ghost In The Machine (Original Mix).webm
+[10:34:24] [0/1] Completed: Ghost In The Machine (Original Mix).webm
+[DONE] Ghost In The Machine (Original Mix).webm
+
+[20260420_103424] Log
+
+[10:34:12] === Starting Download Task ===
+
+[20260420_104111] Log
+
+[10:41:16] === Starting Download Task ===
+[10:41:16] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:41:16] Format: mp3
+[10:41:16] Output: C:\repos\yt-get2\Downloads\20260420_104107 - MichaelCassette_mp3
+[10:41:16] Videos: 1 (single)
+[10:41:16] =================================
+[10:41:18] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:41:18] [youtube:tab] PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF: Downloading webpage
+[10:41:18] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[10:41:18] [youtube] p_RaGkVge04: Downloading webpage
+[10:41:19] [info] p_RaGkVge04: Downloading 1 format(s): 251
+[10:41:19] [info] p_RaGkVge04:: WebM VP9 Opus ~160kbps (medium quality)
+[10:41:19] 
+--- Downloading [1/1]: Ghost In The Machine (Original Mix).webm ---
+[10:41:19] [INFO] Ghost In The Machine (Original Mix).webm
+[10:41:20] [1/1] Completed: Ghost In The Machine (Original Mix).webm
+[DONE] Ghost In The Machine (Original Mix).webm
+[10:41:20] 
+--- Downloading [1/1]: Ghost In The Machine (Original Mix).mp3 ---
+[10:41:20] [INFO] Ghost In The Machine (Original Mix).mp3
+[10:41:29] [generic] Extracting URL: 2>&1
+[10:41:30] 
+========================================
+[10:41:30] Download Complete!
+[10:41:30] ----------------------------------------
+[10:41:30] File: Ghost In The Machine (Original Mix).mp3
+[10:41:30] Time: 0m 14s
+[10:41:30] Output: C:\repos\yt-get2\Downloads\20260420_104107 - MichaelCassette_mp3
+[10:41:30] ========================================
+[10:41:30] [INFO] Creating archive...
+[10:41:32] [OK] C:\repos\yt-get2\Downloads\20260420_104107 - MichaelCassette_mp3.zip
+
+[20260420_104145] Log
+
+[10:41:49] === Starting Download Task ===
+[10:41:49] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:41:49] Format: mp4
+[10:41:49] Output: C:\repos\yt-get2\Downloads\20260420_104140 - MichaelCassette_mp4
+[10:41:49] Videos: 1 (single)
+[10:41:49] =================================
+[10:41:51] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:41:51] [youtube:tab] PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF: Downloading webpage
+[10:41:51] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[10:41:51] [youtube] p_RaGkVge04: Downloading webpage
+[10:41:52] [info] p_RaGkVge04: Downloading 1 format(s): 18
+[10:41:52] [info] p_RaGkVge04:: MP4 360p (standard)
+[10:41:53] 
+--- Downloading [0/1]: Ghost In The Machine (Original Mix).mp4 ---
+[10:41:53] [INFO] Ghost In The Machine (Original Mix).mp4
+[10:41:54] [0/1] Completed: Ghost In The Machine (Original Mix).mp4
+[DONE] Ghost In The Machine (Original Mix).mp4
+[10:41:54] [generic] Extracting URL: 2>&1
+[10:41:55] 
+========================================
+[10:41:55] Download Complete!
+[10:41:55] ----------------------------------------
+[10:41:55] File: Ghost In The Machine (Original Mix).mp4
+[10:41:55] Time: 0m 6s
+[10:41:55] Output: C:\repos\yt-get2\Downloads\20260420_104140 - MichaelCassette_mp4
+[10:41:55] ========================================
+[10:41:55] [INFO] Creating archive...
+[10:41:57] [OK] C:\repos\yt-get2\Downloads\20260420_104140 - MichaelCassette_mp4.zip
+
+[20260420_105730] Log
+
+[10:57:34] === Starting Download Task ===
+[10:57:34] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:57:34] Format: mp3
+[10:57:34] Output: C:\repos\yt-get2\Downloads\20260420_105725 - MichaelCassette_mp3
+[10:57:34] Videos: 1 (single)
+[10:57:34] =================================
+[10:57:35] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[10:57:35] [youtube:tab] PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF: Downloading webpage
+[10:57:36] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[10:57:36] [youtube] p_RaGkVge04: Downloading webpage
+[10:57:37] [info] p_RaGkVge04: Downloading 1 format(s): 251
+[10:57:37] [info] p_RaGkVge04:: WebM VP9 Opus ~160kbps (medium quality)
+[10:57:38] 
+--- Downloading [1/1]: Ghost In The Machine (Original Mix).webm ---
+[10:57:38] [INFO] Ghost In The Machine (Original Mix).webm
+[10:57:38] [1/1] Completed: Ghost In The Machine (Original Mix).webm
+[DONE] Ghost In The Machine (Original Mix).webm
+[10:57:38] 
+--- Downloading [1/1]: Ghost In The Machine (Original Mix).mp3 ---
+[10:57:38] [INFO] Ghost In The Machine (Original Mix).mp3
+[10:57:52] [generic] Extracting URL: 2>&1
+[10:57:53] 
+========================================
+[10:57:53] Download Complete!
+[10:57:53] ----------------------------------------
+[10:57:53] File: Ghost In The Machine (Original Mix).mp3
+[10:57:53] Time: 0m 19s
+[10:57:53] Output: C:\repos\yt-get2\Downloads\20260420_105725 - MichaelCassette_mp3
+[10:57:53] ========================================
+[10:57:53] [INFO] Creating archive...
+[10:57:54] [OK] C:\repos\yt-get2\Downloads\20260420_105725 - MichaelCassette_mp3.zip
+
+[20260420_111132] Log
+
+[11:11:36] === Starting Download Task ===
+[11:11:36] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[11:11:36] Format: mp3
+[11:11:36] Output: C:\repos\yt-get2\Downloads\20260420_111128 - MichaelCassette_mp3
+[11:11:36] Videos: 1 (single)
+[11:11:36] =================================
+[11:11:38] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[11:11:38] [youtube:tab] PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF: Downloading webpage
+[11:11:39] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[11:11:39] [youtube] p_RaGkVge04: Downloading webpage
+[11:11:40] [info] p_RaGkVge04: Downloading 1 format(s): 251
+[11:11:40] [info] p_RaGkVge04:: WebM VP9 Opus ~160kbps (medium quality)
+[11:11:40] 
+--- Downloading [1/1]: Ghost In The Machine (Original Mix).webm ---
+[11:11:40] [INFO] Ghost In The Machine (Original Mix).webm
+[11:11:41] [1/1] Completed: Ghost In The Machine (Original Mix).webm
+[DONE] Ghost In The Machine (Original Mix).webm
+[11:11:41] 
+--- Downloading [1/1]: Ghost In The Machine (Original Mix).mp3 ---
+[11:11:41] [INFO] Ghost In The Machine (Original Mix).mp3
+[11:11:50] [generic] Extracting URL: 2>&1
+[11:11:50] 
+========================================
+[11:11:50] Download Complete!
+[11:11:50] ----------------------------------------
+[11:11:50] File: Ghost In The Machine (Original Mix).mp3
+[11:11:50] Time: 0m 14s
+[11:11:50] Output: C:\repos\yt-get2\Downloads\20260420_111128 - MichaelCassette_mp3
+[11:11:50] ========================================
+[11:11:50] [INFO] Creating archive...
+[11:11:52] [OK] C:\repos\yt-get2\Downloads\20260420_111128 - MichaelCassette_mp3.zip
+
+[20260420_111203] Log
+
+[11:12:07] === Starting Download Task ===
+[11:12:07] URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[11:12:07] Format: mp4
+[11:12:07] Output: C:\repos\yt-get2\Downloads\20260420_111159 - MichaelCassette_mp4
+[11:12:07] Videos: 1 (single)
+[11:12:07] =================================
+[11:12:08] [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[11:12:08] [youtube:tab] PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF: Downloading webpage
+[11:12:09] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[11:12:09] [youtube] p_RaGkVge04: Downloading webpage
+[11:12:10] [info] p_RaGkVge04: Downloading 1 format(s): 18
+[11:12:10] [info] p_RaGkVge04:: MP4 360p (standard)
+[11:12:10] 
+--- Downloading [0/1]: Ghost In The Machine (Original Mix).mp4 ---
+[11:12:10] [INFO] Ghost In The Machine (Original Mix).mp4
+[11:12:11] [0/1] Completed: Ghost In The Machine (Original Mix).mp4
+[DONE] Ghost In The Machine (Original Mix).mp4
+[11:12:12] [generic] Extracting URL: 2>&1
+[11:12:12] 
+========================================
+[11:12:12] Download Complete!
+[11:12:12] ----------------------------------------
+[11:12:12] File: Ghost In The Machine (Original Mix).mp4
+[11:12:12] Time: 0m 5s
+[11:12:12] Output: C:\repos\yt-get2\Downloads\20260420_111159 - MichaelCassette_mp4
+[11:12:12] ========================================
+[11:12:12] [INFO] Creating archive...
+[11:12:14] [OK] C:\repos\yt-get2\Downloads\20260420_111159 - MichaelCassette_mp4.zip
+
+[20260420_120734] Log
+
+[12:07:38] === Starting Download Task ===
+[12:07:38] URL: https://www.youtube.com/watch?v=p_RaGkVge04&list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[12:07:38] Format: mp4
+[12:07:38] Output: C:\repos\yt-get2\Downloads\20260420_120731 - MichaelCassette_mp4
+[12:07:38] Videos: 1 (single)
+[12:07:38] =================================
+[12:07:39] [youtube:tab] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04&list=PLx6c-_ooIkXMJc4BYMYbxzaSfhwQIiOgF
+[12:07:39] [youtube] Extracting URL: https://www.youtube.com/watch?v=p_RaGkVge04
+[12:07:39] [youtube] p_RaGkVge04: Downloading webpage
+[12:07:40] [info] p_RaGkVge04: Downloading 1 format(s): 18
+[12:07:40] [info] p_RaGkVge04:: MP4 360p (standard)
+[12:07:40] 
+--- Downloading [1/1]: Ghost In The Machine (Original Mix).mp4 ---
+[12:07:40] [INFO] Ghost In The Machine (Original Mix).mp4
+[12:07:41] [1/1] Completed: Ghost In The Machine (Original Mix).mp4
+[DONE] Ghost In The Machine (Original Mix).mp4
+[12:07:41] [generic] Extracting URL: 2>&1
+[12:07:42] 
+========================================
+[12:07:42] Download Complete!
+[12:07:42] ----------------------------------------
+[12:07:42] File: Ghost In The Machine (Original Mix).mp4
+[12:07:42] Time: 0m 3s
+[12:07:42] Output: C:\repos\yt-get2\Downloads\20260420_120731 - MichaelCassette_mp4
+[12:07:42] ========================================
+[12:07:42] [INFO] Creating archive...
+[12:07:43] [OK] C:\repos\yt-get2\Downloads\20260420_120731 - MichaelCassette_mp4.zip
